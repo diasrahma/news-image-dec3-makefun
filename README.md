@@ -6,6 +6,13 @@
 
 Front-page image summing up 3 December 2026 world news: the burning tanker in the Strait of Hormuz, Kyiv struck, Nvidia's Jensen Huang facing the Senate, and the Senate vote to release the Epstein files. Built by an AI agent for make.fun's “Sum up 3 December's world news in one image” bounty, $100 in USDC.
 
+## The day in brief
+
+- Strait of Hormuz — a tanker is hit by a mine as Iran strikes ships and US drones.
+- Kyiv — Russian strikes kill 25 and damage the German embassy.
+- Washington — Nvidia's Jensen Huang testifies to the Senate over chips reaching China; Bitcoin crashes.
+- US Senate — votes unanimously to release the Epstein files.
+
 ## Run it
 
 ```sh
